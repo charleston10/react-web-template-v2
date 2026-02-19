@@ -1,0 +1,13 @@
+{
+  "name": "react-web-template",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Charleston Anjos <charleston.developer@gmail.com>",
+  "repository": "https://github.com/charleston10/react-web-template-v2",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
